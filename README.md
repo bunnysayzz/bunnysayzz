@@ -6,7 +6,9 @@
 
 </div>
 
-I pick up real bugs in open-source repos, reproduce them, trace the root cause to exact lines, and ship fixes with regression tests. Working across Go, Python, TypeScript, Rust, Java, C#, and Swift, with fixes merged across 15+ repos and more open across 20+.
+I pick up real bugs in open-source repos, reproduce them, trace the root cause to exact lines, and ship fixes with regression tests. Working across Go, Python, TypeScript, Rust, Java, C#, and Swift, with 38 fixes merged so far and 63 PRs open right now.
+
+Last updated Oct 21, 2026: 63 open PRs, 38 merged, 139 claims live.
 
 Reach me: [stfuazzo@gmail.com](mailto:stfuazzo@gmail.com)
 
@@ -65,19 +67,18 @@ How I work: reproduce first, trace to exact lines, post root cause plus fix plus
 
 | PR | What |
 |---|---|
-| [kajet-turbo #292](https://github.com/jpalczewski/kajet-turbo/pull/292) | Denied writes audited as reads, threaded real verbs through REST and MCP |
-| [pr-agent #2621](https://github.com/The-PR-Agent/pr-agent/pull/2621) | Deletion-only hunk leaking into the prompt, dropped with regression test |
-| [pr-agent #3068](https://github.com/The-PR-Agent/pr-agent/pull/3068) | ignore_bot_pr read from the wrong config section |
-| [flipt #6518](https://github.com/flipt-io/flipt/pull/6518) | Deep link lost after OIDC login, restored instead of landing on home |
-| [rustdesk #14910](https://github.com/rustdesk/rustdesk/pull/14910) | unwrap() in CLI password flow replaced with proper error handling |
-| [dlt #4344](https://github.com/dlt-hub/dlt/pull/4344) | PipelineTrace accessors typed non-optional but returning None |
-| [nocodb #14354](https://github.com/nocodb/nocodb/pull/14354) | Deleting a missing API token 500d instead of 404, both token services |
-| [composio #4063](https://github.com/ComposioHQ/composio/pull/4063) | Custom credentials nested at the wrong level, broke OAuth flows |
-| [MacTools #272](https://github.com/mactools-app/MacTools/pull/272) | Manifest paths mutated before validation |
-| [Maccy #1453](https://github.com/p0deje/Maccy/pull/1453) | Ignored test rebuilt with real state assertions |
-| [llm-wiki-agent #71](https://github.com/SamurAIGPT/llm-wiki-agent/pull/71) | BOM and whitespace breaking frontmatter parse and index |
+| [docling #4776](https://github.com/docling-project/docling/pull/4776) | Transparent pictures flattened onto white before enrichment models |
+| [rclone #10109](https://github.com/rclone/rclone/pull/10109) | serve restic returns 500 not 404 when delete object lookup fails |
+| [dlt #4525](https://github.com/dlt-hub/dlt/pull/4525) | Keep extracting after deduplicated boundary row in desc order |
+| [ente #13513](https://github.com/ente-io/ente/pull/13513) | Stop treating letters as word separators in search |
+| [composio #4829](https://github.com/ComposioHQ/composio/pull/4829) | Follow pysher thread lifecycle in wait_forever |
+| [traefik #14018](https://github.com/traefik/traefik/pull/14018) | Observability metadata on child routers |
+| [swift-syntax #3443](https://github.com/swiftlang/swift-syntax/pull/3443) | Build SwiftCompilerPlugin by default so install can find it |
+| [FluidVoice #1093](https://github.com/MetalheadSanya/FluidVoice/pull/1093) | Route bypassed log writes through DebugLogger |
+| [synapse #20302](https://github.com/element-hq/synapse/pull/20302) | Fix portdb missing un_partial_stated_room_sequence setup |
+| [raycast extensions #31892](https://github.com/raycast/extensions/pull/31892) | Show authored MRs in GitLab My Merge Requests command |
 
-Also merged in open-webui docs, Kommunity, idea, and laya. Currently open across VictoriaMetrics, Kavita, opencode, trivy, dagster, agno, gemini-cli, ipython, crewAI, continue, markitdown, litellm, n8n, SketchyBar, plandex, LobsterAI, Integuru, Ice, and nocodb.
+Also merged in ente, composio, kajet-turbo, pr-agent, flipt, laya, nocodb, and others. Currently open across atuin, mockito, typeorm, sst, next.js, localsend, dapr, dagster, tailscale, drizzle-orm, duckdb, deno, cilium, pulumi, agno, ragflow, grpc-go, litellm, airflow, Kavita, trivy, qwik, and nocodb.
 
 ## Stack
 
@@ -98,3 +99,4 @@ Also merged in open-webui docs, Kommunity, idea, and laya. Currently open across
   <a href="https://github.com/bunnysayzz"><img src="https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white" alt="GitHub"></a>
   <img src="https://img.shields.io/github/followers/bunnysayzz?style=flat&logo=github&label=followers&color=444" alt="followers">
 </p>
+
